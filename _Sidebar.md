@@ -1,7 +1,7 @@
 [Home](https://github.com/captainhookbot/captain_hook/wiki)   
 ## Configuration
 Setting up the bot      
-Adding github webhooks   
+[Adding github webhooks](https://github.com/captainhookbot/captain_hook/wiki/Setting-up-Github)   
 Adding patreon webhooks   
    
 ## Customization
